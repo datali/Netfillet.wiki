@@ -14,7 +14,7 @@ The basic idea behind Netfillet on-line movie rental system is that it will allo
 * JSP, JSTL - front-end
 
 # E-R Diagram
-
+![](https://github.com/datali/Netfillet/e-r.png)
 
 # Rationale for E-R Model
 
